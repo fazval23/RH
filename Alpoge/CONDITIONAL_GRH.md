@@ -38,7 +38,7 @@ Since the integral of (1/n−1/x)x^(−s) over x≥n is n^(−s)/(s(s−1)), the
 
 $$\Phi(s)=\int_1^\infty R_{d,Q}(x)x^{-s}dx=\frac{A_{d,Q}(s)}{s(s-1)}-\frac1{\varphi(Q)(s-1)^2}-\frac{c_{d,Q}}{s-1}.$$
 
-At 1 only the untwisted principal character contributes a pole (the auxiliary conductor is coprime to Q). If A_{d,Q}=k/(s−1)+a₀+O(s−1), k=1/φ(Q), the limiting constant is c=a₀−k by the Abelian limit of the centred remainder. Thus s=1 is removable. In the open critical strip,
+At 1 only the untwisted principal character contributes a pole (the quadratic twist is ramified at the auxiliary prime d, which does not divide Q, so no twisted character is principal). If A_{d,Q}=k/(s−1)+a₀+O(s−1), k=1/φ(Q), the limiting constant is c=a₀−k by the Abelian limit of the centred remainder. Thus s=1 is removable. In the open critical strip,
 
 $$\operatorname{Res}_{s=z}\Phi(s)=\frac{m_Q(z)-m_{d,Q}(z)}{\varphi(Q)z(1-z)},$$
 
