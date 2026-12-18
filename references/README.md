@@ -9,15 +9,15 @@
 
 These internal notes motivate the statements in this repository; they are not independent published verification.
 
-## External source leads requiring primary-source verification
+## External sources checked at statement level (17 December 2026)
 
-As recorded in DUG–ALPÖGE I:
+- [Pinned readable edition](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207), [OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean), eventually_primeRemainder_le_rpow.
+- [Zeros/Criterion.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Zeros/Criterion.lean), New.LFunction_ne_zero_of_primeRemainder_le and its invocation of exists_entireL_quadTwist_ne_zero.
+- [Lean community repository](https://github.com/leanprover-community/riemann-hypothesis), confirming provenance of the readable edition and Alpöge's original announcement at https://alpo.ge/remark.pdf.
+- [Michael Rubinstein's exposition and verification index](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), including *An outline of the shortened proof of the Riemann Hypothesis*, v1.5.15, revised 11 December 2026, and reports of independent compiler/kernel checks.
+- [Mathlib: character orthogonality](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DirichletCharacter/Orthogonality.html) and [von Mangoldt progression L-series](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/PrimesInAP.html).
 
-- Levent Alpöge, announcement dated 20 November 2026, https://alpo.ge/remark.pdf.
-- Shortened Lean development attributed in the internal note to L. Sernau and collaborators, commit 72fead102f663d5c7a407964a13dc0cf9d977207. Reported paths: grh/src/New/Reduction/OneSidedBound.lean and Zeros/Criterion.lean; MainInequality.lean is a further dependency lead.
-- Michael O. Rubinstein, *An outline of the shortened proof of the Riemann Hypothesis*, version 1.5.15, 11 December 2026, as cited by the internal note.
-
-These bibliographic leads have not been independently checked for existence, exact contents, theorem statements or build status during initialization. A and B are conditional inputs regardless of their attribution; the final external GRH declaration is not used as a premise.
+See [the primary-source audit](../audits/ALPOGE_SOURCE_AUDIT.md) for what was and was not verified. A and B remain explicit conditional inputs in the NEXUS manuscript; the final upstream GRH declaration is not a premise. External proof-body dependency verification and independent NEXUS rebuild are still pending.
 
 ## Standard analytic background
 
