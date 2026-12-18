@@ -2,11 +2,11 @@
 
 | ID | Statement | Mathematical status | Lean status |
 |---|---|---|---|
-| DUG-01 | Orthogonality, pole cancellation, collective residue | Classical derivation in detector note | Not certified here |
-| DUG-02 | Mellin energy estimate under holomorphy and growth | Conditional analytic lemma | Not certified here |
-| EXT-A | One-sided arithmetic comparison | External input; attribution and hypotheses require primary-source audit | Not certified here |
-| EXT-B | Quadratic-twist selection | External input; full family quantifiers require audit | Not certified here |
-| ALP-01 | A + B imply Dirichlet GRH | Conditional analytic argument | Not certified here |
+| DUG-01 | Orthogonality, pole cancellation, collective residue | Classical derivation in detector note | Lean code for orthogonality, actual centered L-series and finite residue calculus submitted; analytic residue bridge pending |
+| DUG-02 | Mellin energy estimate under holomorphy and growth | Conditional analytic lemma | Exponent comparison submitted; contour estimate not formalized |
+| EXT-A | One-sided arithmetic comparison | External input; pinned statement matched | Not certified here |
+| EXT-B | Quadratic-twist selection | External input; selector invocation and quantifiers matched | Not certified here |
+| ALP-01 | A + B imply Dirichlet GRH | Conditional analytic argument, audited against upstream shared criterion | Not fully formalized |
 | IND-01 | Independent dyadic positive-deficit bound at b=1/2 | Open arithmetic target | Not certified here |
 
 ## Hostile controls
@@ -24,4 +24,4 @@
 
 ## Change protocol
 
-Every claimed advance must state its exact quantifiers, imported dependencies, proof location, possible counterexamples and revision. A formal status change additionally requires a reproducible build and axiom/dependency audit. No claim has been independently peer reviewed or newly Lean-certified in this initial repository.
+Every claimed advance must state its exact quantifiers, imported dependencies, proof location, possible counterexamples and revision. A formal status change additionally requires a reproducible build and axiom/dependency audit. See [the source audit](ALPOGE_SOURCE_AUDIT.md) and [the Lean receipt](../Lean/VERIFICATION.md). No claim has been independently peer reviewed; certification requires an actual successful build and dependency evidence.
