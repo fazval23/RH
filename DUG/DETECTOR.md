@@ -18,7 +18,7 @@ $$\operatorname{Res}_{s=\rho} B_q(s)=-m_q(\rho),\qquad m_q(\rho)=\sum_{\chi\bmod
 
 All contributing multiplicities have the same sign. Coincident zeros cannot cancel. This detects poles collectively, not individual character labels. The identity includes imprimitive characters and q=1; the extra Euler factors have no zeros for Re(s)>0.
 
-**Status:** classical analytic derivation recorded here; no Lean certification claimed.
+**Status:** classical analytic derivation recorded here. Companion Lean-Harness now contains actual Dirichlet-character and centered-series declarations plus the finite residue-sign calculus. The analytic bridge from L-function zero order to Laurent coefficient and removability at 1 is not formalized. See [verification record](../Lean/VERIFICATION.md) for build and axiom status.
 
 ## DUG-02 — Spectral energy
 
