@@ -14,6 +14,7 @@ Research on the Riemann hypothesis and the generalized Riemann hypothesis for Di
 | [Collective DUG detector](DUG/DETECTOR.md) | Orthogonality, residues, Mellin energy |
 | [Conditional GRH argument](Alpoge/CONDITIONAL_GRH.md) | Explicit assumptions, Landau sign argument and all-modulus conclusion |
 | [Independent deficit target](DUG/INDEPENDENT_DEFICIT.md) | Compact kernel and open arithmetic estimate |
+| [Primary-source audit](audits/ALPOGE_SOURCE_AUDIT.md) | Input matching, corrections and Landau proof audit |
 | [Mathematical audit register](audits/STATUS.md) | Status, adversarial controls and proof obligations |
 | [Lean-Harness integration](Lean/README.md) | Formal verification workflow and [machine-readable obligations](Lean/obligations.json) |
 | [References and provenance](references/README.md) | Internal sources, external leads and classical background |
@@ -40,6 +41,6 @@ The independent branch aims to prove a strict arithmetic power saving without as
 
 ## Authorship and citation
 
-Research author: **Fernando Zavala Zuloaga**. Cite the exact repository revision using [CITATION.cff](CITATION.cff). Imported results retain attribution to their original authors; the reference register distinguishes unverified source leads from standard background.
+Research author: **Fernando Zavala Zuloaga**. Cite the exact repository revision using [CITATION.cff](CITATION.cff). Imported results retain attribution to their original authors; the reference register distinguishes source-matched external statements from unverified proof dependencies and standard background.
 
 No license has been selected.
