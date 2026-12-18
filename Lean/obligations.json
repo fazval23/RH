@@ -7,7 +7,7 @@
       "id": "DUG-01",
       "description": "Character orthogonality, principal-pole cancellation, collective zero residues",
       "depends_on": [],
-      "status": "lean_code_submitted_build_pending_analytic_bridge_open",
+      "status": "eight_declarations_axiom_gate_passed_run_42_analytic_bridge_open_full_build_pending",
       "declarations": [
         "DUG.character_orthogonality",
         "DUG.centeredSeries_eq_logDeriv",
@@ -48,7 +48,7 @@
       "depends_on": [
         "DUG-01"
       ],
-      "status": "exponent_comparison_submitted_contour_estimate_open",
+      "status": "exponent_comparison_axiom_gate_passed_contour_estimate_open",
       "declarations": [
         "DUG.strict_energy_saving"
       ]
@@ -64,15 +64,19 @@
   ],
   "build": {
     "repository": "fazval23/Lean-Harness",
-    "commit": "ccdcff98684f1a9f87c06527f7df55ce576eba4b",
-    "run_id": 50202565557,
+    "commit": "cda2cad522dd7e5c39a600e2b0f2885943fa8311",
+    "run_id": 50203278400,
     "status": "in_progress",
     "certified": false,
     "previous_run": {
-      "run_id": 50201594598,
-      "status": "failure",
-      "failed_declaration": "DUG.centeredSeries_eq_logDeriv",
-      "other_declarations_axiom_output": "seven standard-only; whole module not certified"
+      "run_id": 50202565557,
+      "status": "failure_linter_only",
+      "axiom_checks_passed": 8,
+      "axiom_set": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   }
 }
