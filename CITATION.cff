@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this repository and the specific revision consulted."
+title: "RH: The NEXUS Research Programme"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Zavala Zuloaga
+repository-code: "https://github.com/fazval23/RH"
+abstract: "Research notes on collective detection of Dirichlet L-function zeros, conditional analytic transfers, and independent arithmetic power-saving objectives. This repository does not claim an unconditional proof of GRH or a completed Lean certification."
+keywords:
+  - Riemann hypothesis
+  - Dirichlet L-functions
+  - analytic number theory
+  - NEXUS
+  - Lean 4
