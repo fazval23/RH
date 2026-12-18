@@ -28,20 +28,20 @@ The companion module [Project/DUG.lean](https://github.com/fazval23/Lean-Harness
 
 | Declaration | Mathematical objective | Evidence |
 |---|---|---|
-| DUG.character_orthogonality | Character orthogonality over ℂ, including nonunits | Initial run printed standard axioms only |
-| DUG.centeredSeries_eq_logDeriv | Actual progression L-series identity on Re(s)>1 | Initial run failed simplification; corrected source submitted |
-| DUG.residue_nonpos | Negative finite multiplicity sum is nonpositive | Initial run printed standard axioms only |
-| DUG.residue_strict_neg | One positive multiplicity forces strict negativity | Initial run printed standard axioms only |
-| DUG.residue_eq_zero_iff | No cancellation: collective coefficient vanishes iff all multiplicities vanish | Initial run printed standard axioms only |
-| DUG.selected_mellin_residue_pos | Real-axis sign of the selected Mellin coefficient | Initial run printed standard axioms only |
-| DUG.centered_principal_coefficients | Double and simple coefficient cancellation, algebraic fragment | Initial run printed standard axioms only |
-| DUG.strict_energy_saving | Strict exponent comparison for β>1/2 | Initial run printed standard axioms only |
+| DUG.character_orthogonality | Character orthogonality over ℂ, including nonunits | Run 42 passed axiom allowlist |
+| DUG.centeredSeries_eq_logDeriv | Actual progression L-series identity on Re(s)>1 | Run 42 passed axiom allowlist |
+| DUG.residue_nonpos | Negative finite multiplicity sum is nonpositive | Run 42 passed axiom allowlist |
+| DUG.residue_strict_neg | One positive multiplicity forces strict negativity | Run 42 passed axiom allowlist |
+| DUG.residue_eq_zero_iff | No cancellation: collective coefficient vanishes iff all multiplicities vanish | Run 42 passed axiom allowlist |
+| DUG.selected_mellin_residue_pos | Real-axis sign of the selected Mellin coefficient | Run 42 passed axiom allowlist |
+| DUG.centered_principal_coefficients | Double and simple coefficient cancellation, algebraic fragment | Run 42 passed axiom allowlist |
+| DUG.strict_energy_saving | Strict exponent comparison for β>1/2 | Run 42 passed axiom allowlist |
 
-**Verification qualification:** the first build failed as a whole; the seven standard-only axiom outputs are not a successful full-project certificate. Run 42 tests the corrected source. Consult the [live verification record](../Lean/VERIFICATION.md) for the subsequent result and exact commits.
+**Verification qualification:** run 42 elaborated all eight declarations and the executable axiom gate passed for all eight, with only the three standard axioms. The build nevertheless failed because warnings are treated as errors and a simp argument was unused. The redundant argument was removed without weakening the controls; run 43 is pending. No successful full-project certificate is claimed. Consult the [live verification record](../Lean/VERIFICATION.md) for the subsequent result and exact commits.
 
 ### Actual Lean proofs submitted to the harness
 
-The following is the mathematical portion of the companion module at repair commit ccdcff98684f1a9f87c06527f7df55ce576eba4b; it is reproduced here as a research proof snapshot. The companion's executable axiom allowlist and current build status are authoritative. These are not claims that the analytic continuation, contour shifts or GRH are completely formalized.
+The following is the mathematical portion of the companion module at repair commit cda2cad522dd7e5c39a600e2b0f2885943fa8311; it is reproduced here as a research proof snapshot. The companion's executable axiom allowlist and current build status are authoritative. These are not claims that the analytic continuation, contour shifts or GRH are completely formalized.
 
 ```lean
 import Mathlib
@@ -78,7 +78,7 @@ theorem centeredSeries_eq_logDeriv (q : ℕ) [NeZero q] (s : ℂ) (hs : 1 < s.re
   have hq : 0 < q := Nat.pos_of_ne_zero (NeZero.ne q)
   have ht : (q.totient : ℂ) ≠ 0 := by
     exact_mod_cast (Nat.ne_of_gt (Nat.totient_pos.mpr hq))
-  simp [← mul_assoc, ht]
+  simp [ht]
   <;> field_simp [ht]
   <;> ring
 
