@@ -64,9 +64,15 @@
   ],
   "build": {
     "repository": "fazval23/Lean-Harness",
-    "commit": "bb37fa3118e736481ac83a11a63f566d5e35acf9",
-    "run_id": 50201594598,
+    "commit": "ccdcff98684f1a9f87c06527f7df55ce576eba4b",
+    "run_id": 50202565557,
     "status": "in_progress",
-    "certified": false
+    "certified": false,
+    "previous_run": {
+      "run_id": 50201594598,
+      "status": "failure",
+      "failed_declaration": "DUG.centeredSeries_eq_logDeriv",
+      "other_declarations_axiom_output": "seven standard-only; whole module not certified"
+    }
   }
 }
