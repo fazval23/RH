@@ -9,7 +9,8 @@ Companion: [Lean-Harness](https://github.com/fazval23/Lean-Harness), private and
 - Commit tested: bb37fa3118e736481ac83a11a63f566d5e35acf9.
 - [GitHub Actions run 41](https://github.com/fazval23/Lean-Harness/actions/runs/50201594598).
 - Run 41 reached Lean compilation and failed at centeredSeries_eq_logDeriv (simp made no progress). The other seven #print axioms outputs listed only the three allowed standard axioms; the failed declaration depended on sorryAx (Lean's error recovery), which was rejected by the allowlist. The module as a whole was not certified.
-- Repair commit: ccdcff98684f1a9f87c06527f7df55ce576eba4b. [Run 42](https://github.com/fazval23/Lean-Harness/actions/runs/50202565557) is in progress. No successful project-level build has yet been observed.
+- Repair commit: ccdcff98684f1a9f87c06527f7df55ce576eba4b. [Run 42](https://github.com/fazval23/Lean-Harness/actions/runs/50202565557) completed with all eight declarations listing standard axioms only, and all eight executable allowlist checks passing. The whole build failed solely on an unused simp argument treated as an error. The suggested removal was applied without weakening warningAsError or the axiom gate.
+- Second repair commit: cda2cad522dd7e5c39a600e2b0f2885943fa8311. [Run 43](https://github.com/fazval23/Lean-Harness/actions/runs/50203278400) is in progress. No successful project-level build has yet been observed.
 - Source uses no sorry placeholders; its executable allowlist rejects all axioms except the standard three (propext, Classical.choice, Quot.sound). No external GRH theorem is imported.
 
 | Declaration | Exact scope |
