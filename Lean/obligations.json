@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "companion_repository": "fazval23/Lean-Harness",
+  "certified_count": 0,
+  "obligations": [
+    {
+      "id": "DUG-01",
+      "description": "Character orthogonality, principal-pole cancellation, collective zero residues",
+      "depends_on": [],
+      "status": "not_formalized_here"
+    },
+    {
+      "id": "EXT-A",
+      "description": "Audit external one-sided comparison and its exact dependencies",
+      "depends_on": [],
+      "status": "external_input_unverified_here"
+    },
+    {
+      "id": "EXT-B",
+      "description": "Audit twist selector for every finite box including H=0",
+      "depends_on": [],
+      "status": "external_input_unverified_here"
+    },
+    {
+      "id": "ALP-01",
+      "description": "Mellin transform and residue identity; Landau argument; induction and functional equation",
+      "depends_on": [
+        "DUG-01",
+        "EXT-A",
+        "EXT-B"
+      ],
+      "status": "conditional_not_formalized_here"
+    },
+    {
+      "id": "DUG-02",
+      "description": "Mellin inversion and fixed-modulus energy under analytic hypotheses",
+      "depends_on": [
+        "DUG-01"
+      ],
+      "status": "conditional_not_formalized_here"
+    },
+    {
+      "id": "IND-01",
+      "description": "Independent compact positive-deficit estimate at critical exponent",
+      "depends_on": [
+        "DUG-01"
+      ],
+      "status": "open"
+    }
+  ]
+}
