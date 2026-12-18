@@ -8,7 +8,8 @@ Companion: [Lean-Harness](https://github.com/fazval23/Lean-Harness), private and
 - Toolchain and Mathlib: v4.33.1 as pinned by the companion.
 - Commit tested: bb37fa3118e736481ac83a11a63f566d5e35acf9.
 - [GitHub Actions run 41](https://github.com/fazval23/Lean-Harness/actions/runs/50201594598).
-- Status at publication: **build in progress, not yet certified**. Lean installation and Mathlib cache setup succeeded; the build must still finish and the axiom log must be inspected.
+- Run 41 reached Lean compilation and failed at centeredSeries_eq_logDeriv (simp made no progress). The other seven #print axioms outputs listed only the three allowed standard axioms; the failed declaration depended on sorryAx (Lean's error recovery), which was rejected by the allowlist. The module as a whole was not certified.
+- Repair commit: ccdcff98684f1a9f87c06527f7df55ce576eba4b. [Run 42](https://github.com/fazval23/Lean-Harness/actions/runs/50202565557) is in progress. No successful project-level build has yet been observed.
 - Source uses no sorry placeholders; its executable allowlist rejects all axioms except the standard three (propext, Classical.choice, Quot.sound). No external GRH theorem is imported.
 
 | Declaration | Exact scope |
