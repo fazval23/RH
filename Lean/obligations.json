@@ -7,19 +7,27 @@
       "id": "DUG-01",
       "description": "Character orthogonality, principal-pole cancellation, collective zero residues",
       "depends_on": [],
-      "status": "not_formalized_here"
+      "status": "lean_code_submitted_build_pending_analytic_bridge_open",
+      "declarations": [
+        "DUG.character_orthogonality",
+        "DUG.centeredSeries_eq_logDeriv",
+        "DUG.residue_nonpos",
+        "DUG.residue_strict_neg",
+        "DUG.residue_eq_zero_iff",
+        "DUG.centered_principal_coefficients"
+      ]
     },
     {
       "id": "EXT-A",
       "description": "Audit external one-sided comparison and its exact dependencies",
       "depends_on": [],
-      "status": "external_input_unverified_here"
+      "status": "primary_statement_matched_external_dependencies_unverified_here"
     },
     {
       "id": "EXT-B",
       "description": "Audit twist selector for every finite box including H=0",
       "depends_on": [],
-      "status": "external_input_unverified_here"
+      "status": "primary_invocation_matched_external_dependencies_unverified_here"
     },
     {
       "id": "ALP-01",
@@ -29,7 +37,10 @@
         "EXT-A",
         "EXT-B"
       ],
-      "status": "conditional_not_formalized_here"
+      "status": "source_audited_conditional_analytic_proof_full_formalization_open",
+      "declarations": [
+        "DUG.selected_mellin_residue_pos"
+      ]
     },
     {
       "id": "DUG-02",
@@ -37,7 +48,10 @@
       "depends_on": [
         "DUG-01"
       ],
-      "status": "conditional_not_formalized_here"
+      "status": "exponent_comparison_submitted_contour_estimate_open",
+      "declarations": [
+        "DUG.strict_energy_saving"
+      ]
     },
     {
       "id": "IND-01",
@@ -47,5 +61,12 @@
       ],
       "status": "open"
     }
-  ]
+  ],
+  "build": {
+    "repository": "fazval23/Lean-Harness",
+    "commit": "bb37fa3118e736481ac83a11a63f566d5e35acf9",
+    "run_id": 50201594598,
+    "status": "in_progress",
+    "certified": false
+  }
 }
