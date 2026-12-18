@@ -2,8 +2,8 @@
 
 | ID | Statement | Mathematical status | Lean status |
 |---|---|---|---|
-| DUG-01 | Orthogonality, pole cancellation, collective residue | Classical derivation in detector note | Lean code for orthogonality, actual centered L-series and finite residue calculus submitted; analytic residue bridge pending |
-| DUG-02 | Mellin energy estimate under holomorphy and growth | Conditional analytic lemma | Exponent comparison submitted; contour estimate not formalized |
+| DUG-01 | Orthogonality, pole cancellation, collective residue | Classical derivation in detector note | Run 42 passed axiom gate for orthogonality, centered L-series and finite residue calculus; strict build pending, analytic residue bridge open |
+| DUG-02 | Mellin energy estimate under holomorphy and growth | Conditional analytic lemma | Exponent comparison passed axiom gate in run 42; contour estimate not formalized |
 | EXT-A | One-sided arithmetic comparison | External input; pinned statement matched | Not certified here |
 | EXT-B | Quadratic-twist selection | External input; selector invocation and quantifiers matched | Not certified here |
 | ALP-01 | A + B imply Dirichlet GRH | Conditional analytic argument, audited against upstream shared criterion | Not fully formalized |
